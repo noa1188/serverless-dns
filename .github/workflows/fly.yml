@@ -67,8 +67,8 @@ env:
   # local-only, remote-only (default)
   FLY_BUILDER_TYPE: ${{ github.event.inputs.builder }}
   # default fly app to deploy to (typically, dev)
-  FLY_APP: "dz-202612"
-  FLY_TLS_APP: "dz-202612"
+  FLY_APP: "sinotrans"
+  FLY_TLS_APP: "sinotrans"
   FLY_PROD_ONEBOX_APP: "rdns"
   FLY_PROD_APP: "udns"
   FLY_CFG: "fly.toml"
