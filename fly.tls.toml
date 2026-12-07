@@ -1,4 +1,5 @@
-app = "dz-202612"
+primary_region = "hkg"
+app = "sinotrans"
 
 kill_signal = "SIGINT"
 kill_timeout = "15s"
