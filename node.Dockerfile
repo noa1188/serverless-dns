@@ -23,6 +23,7 @@ ENV NODE_OPTIONS="--max-old-space-size=200 --heapsnapshot-signal=SIGUSR2"
 # get working dir in order
 WORKDIR /app
 # external deps not bundled by webpack
+RUN apk add --no-cache git python3 make g++
 RUN npm i @riaskov/mmap-io@github:ignoramous/mmap-io#7f0925b989eac749ced440e51e616dfff4873ecd
 
 COPY --from=setup /app/dist ./
