@@ -1,4 +1,4 @@
-primary_region = "hkg"
+primary_region = "sin"
 app = "sinotrans"
 
 kill_signal = "SIGINT"
